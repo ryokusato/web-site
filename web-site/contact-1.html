@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ja" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未送信展| UNSENT EXHIBITION</title>
+
+<!-- CSS読込 -->
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/common-1.css" rel="stylesheet">
+    <link href="css/contact-1.css" rel="stylesheet">
+
+<!-- googleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Shippori+Mincho&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <!-- ノイズ・CRTスクリーン演出 OVERLAY -->
+    <div class="crt-overlay"></div>
+    <div class="noise-overlay"></div>
+    <div class="glitch-flash" id="glitchFlash"></div>
+
+    <header>
+        <div class="header">
+            <div class="logo-group">
+                <!-- 常時点滅するランプ -->
+                <span class="lamp"></span>
+                    <!-- タイトルテキスト -->
+                <span class="logo-title">未送信展</span>
+                <span class="separator">｜</span>
+                <span class="logo-sub">UNSENT EXHIBITION</span>
+            </div><!-- logo-group -->
+            <nav class="">
+                <ul class="nav">
+                    <li><a href="index.html#about">概要</a></li>
+                    <li><a href="index.html#preview">プレビュー</a></li>
+                    <li><a href="index.html#guide">撮影ガイドライン</a></li>
+                    <li><a href="index.html#faq">Q&A</a></li>
+                    <li><a href="#">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            <div>
+                
+            </div>
+        </div><!-- header -->
+    </header>
+   
+  
+    <section>
+        <div class="q">
+            <img src="img/logo.png" class="q-bg-logo" alt="ロゴ">
+            <div class="q-content">
+                <!-- タイトルとキャラクターを囲むエリア -->
+                <div class="q-title-area">
+                    <h1 data-text="お問い合わせ">お問い合わせ</h1>
+                    <img src="img/tama.png" class="q-tama" alt="キャラクター">
+                </div>
+                
+                <div class="q-desc">
+                    <h2 class="q-sub">相談や質問はここで受け付けております。気軽にお問い合わせください。</h2>
+                    <p>※IPアドレスを記録しております。いたずらや嫌がらせは、ご遠慮ください。</p>
+                    <p>※当展示会後に発生した現象に関するお問い合わせは現在受け付けておりません。</p>
+                        </div>
+                    </div>
+        </div>
+        <!-- スマホUIシミュレーター型 チャットフォーム -->
+        <div class="phone-simulator">
+            <!-- 上部ステータスバー -->
+            <div class="phone-status-bar">
+                <span class="time">23:45</span>
+                <div class="phone-notch"></div>
+                <div class="status-icons">
+                    <i class="fa-solid fa-wifi"></i>
+                    <span class="battery-text">14%</span>
+                </div>
+            </div>
+
+            <!-- タブ -->
+            <div class="phone-tabs">
+                <button class="tab-btn active" type="button">
+                    自動応答チャット
+                    <span>SYSTEM_LOG</span>
+                </button>
+            </div>
+
+            <!-- チャット表示エリア（スマホ画面） -->
+            <div class="phone-screen chat-box" id="chatBox">
+                <div class="message bot">こんにちは。あなたの名前（またはPN）を教えてください。</div>
+            </div>
+
+            <!-- スマホ下部入力エリア -->
+            <form class="phone-footer-chat" id="chatForm">
+                <input type="text" id="userInput" placeholder="ここに入力してください..." autocomplete="off" required>
+                <button type="submit" id="sendBtn" aria-label="送信">
+                    <i class="fa-solid fa-paper-plane"></i>
+                </button>
+            </form>
+        </div>
+        
+    </section>
+
+    <div class="sticky">
+        <div  id="hamburger">
+            <span class="inner_line" id="line1"></span>
+            <span class="inner_line" id="line2"></span>
+            <span class="inner_line" id="line3"></span>
+        </div>
+        <div class="pass-container">
+            <div class="input-group">
+                <input type="password" id="passInput" placeholder="蜷榊燕を蜈･蜉してください。">
+                <button id="passBtn" aria-label="入室">
+                <img src="img/nokoru.png" alt="入室アイコン">
+                </button>
+            </div>
+        </div>
+            <!-- TOPに戻るボタン -->
+         <div>
+            <a href="index.html" id="topBtn" aria-label="ページトップへ戻る">
+                <img src="img/logo.png" alt="TOP"> 
+            </a>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top" alt="未送信展">
+                <img src="img/logo.png">
+                <div class="f-item1">
+                    <p>企画・主催：未送信展実行委員会 / 協力：デジタル遺品検証機構<br>
+                        © 2026 UNSENT EXHIBITION. ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jquery読込 -->
+     <script src="js/jquery-3.6.0.min.js"></script>
+     <script src="js/javascript-1.js"></script>
+     <script src="js/contact.js"></script>
+</body>
+</html>

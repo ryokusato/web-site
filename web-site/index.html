@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="ja" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未送信展| UNSENT EXHIBITION</title>
+    <!-- 基本のファビコン（SVG推奨・なければPNGでも可） -->
+  <link rel="icon" href="img/tama.png" type="image/svg+xml">
+
+<!-- CSS読込 -->
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/common-1.css" rel="stylesheet">
+    <link href="css/style-1.css" rel="stylesheet">
+    <link href="css/contact-1.css" rel="stylesheet">
+
+<!-- googleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Shippori+Mincho&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <!-- ノイズ・CRTスクリーン演出 OVERLAY -->
+    <div class="crt-overlay"></div>
+    <div class="noise-overlay"></div>
+    <div class="glitch-flash" id="glitchFlash"></div>
+
+    <header>
+        <div class="header">
+            <div class="logo-group">
+                <!-- 常時点滅するランプ -->
+                <span class="lamp"></span>
+                    <!-- タイトルテキスト -->
+                <span class="logo-title">未送信展</span>
+                <span class="separator">｜</span>
+                <span class="logo-sub">UNSENT EXHIBITION</span>
+            </div><!-- logo-group -->
+            <nav class="">
+                <ul class="nav">
+                    <li><a href="#about">概要</a></li>
+                    <li><a href="#preview">プレビュー</a></li>
+                    <li><a href="#guide">撮影ガイドライン</a></li>
+                    <li><a href="#faq">Q&A</a></li>
+                    <li><a href="contact-1.html">お問い合わせ</a></li>
+                </ul>
+            </nav>
+            <div>
+                
+            </div>
+        </div><!-- header -->
+    </header>
+   
+    <!-- メインビジュアル / Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="badge">期間限定開催</div>
+            <h1 data-text="未送信展">未送信展</h1>
+            <p class="subtitle">ー誰にも届かなかった、言葉の墓場ー</p>
+            <div class="hero-desc">
+                <p>スマホに残された下書き、</p>
+                <p>送信エラーのまま放置されたメール、消去されたメモ帳。</p>
+                <p>声にならなかった暗闇の記憶。その先にある結末はあなた次第。</p>
+            </div>
+            <div class="date-info">
+                20XX.11.04 [Fri] - 11.16 [Wed]
+            </div>
+                <p>会場：某所・地上350ｍ特設展示室</p>
+            </div>
+        </div>
+                <div class="scroll-indicator">
+                    <span>SCROLL DOWN</span>
+                    <div class="arrow"></div>
+                </div>
+    </section> 
+
+    <section class="about wrap" id="about">
+        <div class="about-title">
+            <h2 class="maintitle" data-text="未送信展とは">未送信展とは</h2>
+            <p>スマートフォンやパソコンに眠っている未送信のメッセージ。<br>
+                本展は、そういった届けられなかった想いが最後に流れ着く場所です。<br>
+                告白、謝罪、遺言、助けを求める叫び、そして正気を失った人々の狂気。<br>
+                あなたがあの日、あの時、送れなかった想いと、再会を果たせる場所でもあります。<br>
+                本展では、様々な誰かが遺した「未送信データ」の一部を復元・公開いたします。</p>
+            <div class="screen">当展示には、精神的負荷を与える表現や、未解決事件・災害の記録に関する手記が含まれています。</div>
+        </div>
+
+        <div class="about-contents">
+            <div class="about-caption">
+                <div class="about-item">
+                    <h2 data-text="◆ POINT 1">◆ POINT 1</h2>
+                    <h3>バックライトのみが照らす「端末回廊」</h3>
+                        <div class="item-img">
+                            <img src="img/about-img-1.jpg" alt="#"></img>
+                        </div>
+                    <p>PC・スマートフォンの画面から発せられる<br>
+                        青白い光が会場を、進むべき方向を照らします。<br>
+                        静かな闇の中で、誰かの強い想いに触れ、<br>
+                        自分と向き合うのに適した空間となっています。
+                    </p>
+                </div>
+                <div class="about-item">
+                    <h2 data-text="◆ POINT 2">◆ POINT 2</h2>
+                    <h3>交差する3つの視点で見る物語</h3>
+                        <div class="item-img">
+                            <img src="img/about-img-2.jpg" alt="#"></img>
+                        </div>
+                    <p>今回のメインとなるなのは、消えた女子高生、<br>
+                        担任教師、怪しい男。この３人の残した記録。<br>
+                        複数の端末に散りばめられた情報を繋ぐことで<br>
+                        事件の真相が浮かび上がります。
+                    </p>
+                </div>
+                <div class="about-item">
+                    <h2 data-text="◆ POINT 3">◆ POINT 3</h2>
+                    <h3>パスワードと最後の選択</h3>
+                    <p>
+                        無数の端末が並ぶ回廊を抜けた先にある部屋であなたを待つのは、あらゆる事象に干渉できる特殊な端末。<br>
+                        それを用いれば、事件の顛末を左右することができるメールを送ることができ、物語の結末が変わります。<br>
+                        端末の操作に必要なパスワードをは、事件の真相にたどり着いた方であればわかるはずです。<br>
+                        数多の未送信データに触れたあなたが、最後にどのような選択をするのか楽しみにしております。
+                    </p>
+                </div>
+            </div> 
+        </div>
+    </section>
+    <section>  
+        <div class="preview wrap" id="preview">
+            <div class="preview-title">
+                <h2 class="maintitle" data-text="復元された未送信テキスト">復元された未送信テキスト</h2>
+                <p>端末を操作して残された下書きを閲覧してください。</p>
+            </div>
+        <!-- スマホUIシミュレーター -->
+        <div class="phone-simulator">
+            
+            <!-- スマホ上部ステータスバー -->
+            <div class="phone-status-bar">
+                <span id="phoneTime">02:47 AM</span>
+                <div class="phone-notch"></div>
+                <div class="status-icons">
+                    <span style="font-size: 9px;">📶</span>
+                    <span class="battery-text">1%</span>
+                    <span>🪫</span>
+                </div>
+            </div>
+
+            <!-- タブ切替 (人物選択) -->
+            <div class="phone-tabs">
+                <button type="button" data-tab="0" id="tab-0" class="tab-btn active">
+                    端末 A<br><span>女子高生のメモ</span>
+                </button>
+                <button type="button" data-tab="1" id="tab-1" class="tab-btn">
+                    端末 B<br><span>教師の下書き</span>
+                </button>
+                <button type="button" data-tab="2" id="tab-2" class="tab-btn">
+                    端末 C<br><span>正体不明のログ</span>
+                </button>
+            </div>
+
+            <!-- メール/メモ詳細画面 -->
+            <div class="phone-screen">
+                <div>
+                    <!-- ヘッダー情報 -->
+                    <div class="msg-header">
+                        <div class="msg-meta">
+                            <span>宛先: <span id="msgTo" class="msg-to">???</span></span>
+                            <span id="msgDate" class="msg-date">2024.10.14 03:12</span>
+                        </div>
+                        <div class="msg-subject-row">
+                            件名: <span id="msgSubject" class="msg-subject">（無題）</span>
+                        </div>
+                    </div>
+
+                    <!-- 本文 (タイピングアニメーション用) -->
+                    <div class="msg-content" id="msgContent"></div>
+                </div>
+
+                <!-- ステータス通知 -->
+                <div id="errorBanner" class="error-banner hidden">
+                    <span>⚠️</span>
+                    <span id="errorMsg">送信エラー: 宛先が存在しません</span>
+                </div>
+            </div>
+
+            <!-- スマホ下部送信ボタンアクション -->
+            <div class="phone-footer">
+                <span class="draft-id" id="draftId">DRAFT_ID: #094-A</span>
+                    <button type="button" id="sendBtn" class="send-btn">
+                     <span>✉️ 送信を試みる</span>
+                </button>
+            </div>
+
+        </div>
+    </section>
+    
+
+
+    <section class="guide wrap" id="guide">
+        <div class="guide-title">
+                <h2 class="maintitle" data-text="撮影＆実況ガイドライン">撮影＆実況ガイドライン</h2>
+            <div class="guide-text">
+                <p>撮影＆実況ガイドラインをご案内いたします。<br>
+                    当ガイドラインは順次更新される可能性がございます。<br>
+                    更新があった場合は、最新のガイドラインに沿っていただけますと幸いです。    
+                </p>
+                    <p class="last-modified">最終更新日：<span id="update"></span></p>
+            </div>
+            <div class="guide-contents">
+                <span>■撮影について</span>
+                <p>イベント会場内は撮影可能です。ただし、周りの方の写り込みにご注意ください。<br>
+                    また一部撮影禁止エリアが設けられる可能性がございます。</p>
+                <span>■ネタバレについて</span>
+                <p>伏字サービスを使用するなど未体験者の方にご配慮いただけましたら、ネタバレの制限はございません。</p>
+                <p>ただし、ブログなどに謎解きの答えを書かれますと、検索時にヒットする可能性がございますので、答えや重要なキーワードを記載することはご遠慮ください。</p>
+                <span>■実況について</span>
+                <p>YouTube等による実況も問題ございません。ただし、以下の部分にご注意ください。</p>
+                <span>注意事項</span><br>
+                    <a>・生配信はご遠慮ください</a><br>
+                    <a>・他の方の写り込み（音声含む）に十分ご注意ください</a><br>
+                    <a>・一部撮影禁止エリアが設けられる可能性がございます</a><br>
+                <br>
+                <span>概要欄に以下を記載してください</span>
+                    <li><a>・未送信展特設ページ：</a><a class="link" href="file:///C:/Users/R8_08web/Desktop/WEB%E3%82%B5%E3%82%A4%E3%83%88%E8%A3%BD%E4%BD%9C%E8%AA%B2%E9%A1%8C%EF%BC%93%E4%BD%9C%E7%9B%AE/web-site/under.html">https://xxxxxxxxxxxx.net</a></li>
+                    <li><a>・送信展公式X：</a><a class="link" href="file:///C:/Users/R8_08web/Desktop/WEB%E3%82%B5%E3%82%A4%E3%83%88%E8%A3%BD%E4%BD%9C%E8%AA%B2%E9%A1%8C%EF%BC%93%E4%BD%9C%E7%9B%AE/web-site/under.html">https://x.com/xxxxxxxxxxx</a></li>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq wrap" id="faq">
+        <div class="faq-title">
+                <h2 class="maintitle" data-text="Q&A　よくあるご質問">Q&A　よくあるご質問</h2>
+        </div>
+        <div class="faq-container">
+            <details class="faq-item" >
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 謎解きはありますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 謎解きや考察要素があります。スマホ上でヒントを確認できますので、ご安心ください。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> チケットはどこで購入できますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 探してください。常に見えているはずです。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 驚かせる演出はありますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 本展では、ジャンプスケア（突然驚かせる演出）はございません。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 体験にどれくらいの時間がかかりますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> １周60～90分ほどを想定しています。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 友達と一緒に参加しても楽しめますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 複数人での参加も歓迎しております。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> イベントの内容はフィクションですか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> はい、フィクションです。ただし、それは物語としてあなたの日常を浸食いたします。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 物語を全て体験し終わった状態でも、再度イベントを体験することはできますか？</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 追加でチケットを購入することで再度ご体験いただけます。お得な周遊チケットもご用意しております。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> キャラクターの名前を教えてください。</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 四角い方が「タマ」、人型の方が「ノコル」です。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> 会場の場所がよくわかりません。</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> とても高い建物の中です。</p>
+                </div>
+            </details>
+
+            <details class="faq-item">
+                <summary class="faq-question">
+                <span class="q-text"><span class="q-label">Q.</span> パスワードを教えてください。</span>
+                <span class="faq-icon"></span>
+                </summary>
+                <div class="faq-answer">
+                <p><span class="a-label">A.</span> 既に回答済みです。</p>
+                </div>
+            </details>
+        </div>
+    </section>
+    
+    <section>
+        <div class="contact wrap" id="contact">
+            <div class="contact-btn">
+                <a href="contact-1.html" class="btn">お問い合わせ</a>
+            </div>
+                <ul class="sns-nav">
+                    <li>
+                        <a href="under.html">
+                            <img src="img/logo-x.svg" alt="X">
+                        </a>
+                    </li>
+                    <li>
+                        <a href="under.html">
+                            <picture>
+                                <img src="img/yt_icon_white_digital.png" alt="Youtube">
+                            </picture>
+                        </a>
+                    </li>
+                </ul>
+        </div>
+    </section>
+
+    <div class="sticky">
+        <div  id="hamburger">
+            <span class="inner_line" id="line1"></span>
+            <span class="inner_line" id="line2"></span>
+            <span class="inner_line" id="line3"></span>
+        </div>
+        <div class="pass-container">
+            <div class="input-group">
+                <input type="password" id="passInput" placeholder="蜷榊燕を蜈･蜉してください。">
+                <button id="passBtn" aria-label="入室">
+                <img src="img/nokoru.png" alt="入室アイコン">
+                </button>
+            </div>
+        </div>
+            <!-- TOPに戻るボタン -->
+         <div>
+            <a href="#" id="topBtn" aria-label="ページトップへ戻る">
+                <img src="img/logo.png" alt="TOP"> 
+            </a>
+        </div>
+    </div>
+    <footer>
+        <div class="footer-inner">
+            <div class="footer-top" alt="未送信展">
+                <img src="img/logo.png">
+                <div class="f-item1">
+                    <p>企画・主催：未送信展実行委員会 / 協力：デジタル遺品検証機構<br>
+                        © 2026 UNSENT EXHIBITION. ALL RIGHTS RESERVED.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jquery読込 -->
+     <script src="js/jquery-3.6.0.min.js"></script>
+     <script src="js/javascript-1.js"></script>
+</body>
+</html>

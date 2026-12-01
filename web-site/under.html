@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja" class="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>未送信展| UNSENT EXHIBITION</title>
+
+<!-- CSS読込 -->
+    <link href="css/reset.css" rel="stylesheet">
+    <link href="css/common-1.css" rel="stylesheet">
+    <link href="css/contact-1.css" rel="stylesheet">
+    <link href="css/under.css" rel="stylesheet">
+
+<!-- googleFonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Shippori+Mincho&family=Zen+Kaku+Gothic+New&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <div class="maintenance-container">
+        <!-- グリッチタイトル -->
+        <h1 class="maintitle" id="glitchTitle" data-text="まもなく公開">まもなく公開</h1>
+
+        <!-- 説明文 -->
+        <p class="maintenance-text">
+            スマートフォンやパソコンに眠る、届けられなかったデータ。<br>
+            その記憶を復元するため、現在回廊の構築を進めております。<br>
+            扉が開かれるまで、今しばらくお待ちください。
+        </p>
+
+        <!-- 注意書き風の警告ボックス（JSでステータスメッセージが切り替わります） -->
+        <div class="screen" id="statusScreen">
+            現在、一部の未送信データにアクセス制限がかけられています。
+        </div>
+
+        <!-- 復元率メーター風の演出 -->
+        <div class="progress-wrapper">
+            <span class="progress-label">DATA RESTORATION: <span id="progressPercent">0</span>%</span>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progressFill"></div>
+            </div>
+        </div>
+
+        <!-- リンクボタン -->
+        <a href="index.html" target="_blank" rel="noopener" class="back-link">TOPへ</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+    <!-- jquery読込 -->
+     <script src="js/jquery-3.6.0.min.js"></script>
+     <script src="js/javascript-1.js"></script>
+     <script src="js/under.js"></script>
+</body>
+</html>
